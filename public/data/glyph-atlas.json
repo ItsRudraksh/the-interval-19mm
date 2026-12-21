@@ -1,0 +1,6 @@
+{
+  "grid": 8,
+  "cellSize": 128,
+  "atlasSize": 1024,
+  "chars": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,"
+}
